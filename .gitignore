@@ -1,0 +1,6 @@
+*.conf.bak
+*backup*.conf
+*.lic
+*secret*
+*.log
+.env
