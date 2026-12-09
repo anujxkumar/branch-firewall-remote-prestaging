@@ -28,7 +28,7 @@
    - HQ firewall: IKE gateway peer address → new WAN IP
    - AWS: create a **new customer gateway** with the new IP and swap the VPN connection to it (customer gateway IPs can't be edited); update the tunnel config from the new download
    - Other branches: remote-gw → new WAN IP
-5. Bring up the tunnels (`set status up` on the tunnel interfaces) and run the test matrix from [paloalto-fortigate-aws-s2s-vpn](https://github.com/kumarxanuj/paloalto-fortigate-aws-s2s-vpn).
+5. Bring up the tunnels (`set status up` on the tunnel interfaces) and run the test matrix from [paloalto-fortigate-aws-s2s-vpn](https://github.com/anujxkumar/paloalto-fortigate-aws-s2s-vpn).
 6. AP: confirm adoption, SSIDs broadcasting, clients on the right VLANs.
 7. Users: one test from each VLAN/SSID.
-8. Back up the final config; complete the [handover template](../templates/site-handover-template.md).
+8. Back up the final config and record it with the site documentation (IPs, VPN peers, port map, admin accounts).
