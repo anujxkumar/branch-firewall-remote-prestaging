@@ -3,6 +3,13 @@
 > **Use this when:** a new branch firewall (and AP/switch) must be configured before it reaches site, using a non-technical person's location for power and internet.
 > **Platforms:** FortiGate (any), Ruckus/Meraki AP  ·  **Effort:** 4–8 h remote + shipping  ·  **Risk:** Low–Medium
 
+> [!NOTE]
+> **In plain words:** Setting up a firewall for a new branch office is easier before it gets there. This guide gets the box online at a temporary spot (any office, even someone's home), configures everything remotely, then ships it. On install day someone just plugs it in and you check that it works.
+>
+> **Who it helps:** IT teams opening branch sites without sending an engineer.  
+> **What you end up with:** A fully configured firewall (and Wi-Fi) that works the moment it's plugged in on site.  
+> **Real-world size:** 4–8 hours of remote work, plus shipping.
+
 **At a glance**
 
 ```mermaid
