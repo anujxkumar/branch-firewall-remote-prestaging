@@ -3,6 +3,17 @@
 > **Use this when:** a new branch firewall (and AP/switch) must be configured before it reaches site, using a non-technical person's location for power and internet.
 > **Platforms:** FortiGate (any), Ruckus/Meraki AP  ·  **Effort:** 4–8 h remote + shipping  ·  **Risk:** Low–Medium
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Engineer at<br/>office or home"] --> B["New firewall<br/>staged on bench"]
+  B --> C["Config: WAN, LAN,<br/>VPN, policies"]
+  C --> D["Ship to branch"]
+  D --> E["Local plugs in<br/>WAN + LAN"]
+  E --> F["Tunnel up,<br/>remote checks"]
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
