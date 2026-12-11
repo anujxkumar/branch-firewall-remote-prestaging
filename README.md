@@ -156,6 +156,15 @@ Factory reset (`execute factoryreset`) and restore the pre-staging backup. Nothi
 
 ---
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **How to configure a FortiGate before shipping it to a branch office**: Pre-staging at a helper's location.
+- **Zero-touch FortiGate deployment with FortiGate Cloud**: Cloud key and template approach.
+- **Non-technical person needs to plug in a firewall at a remote site**: Photo guide for helpers.
+- **Cut over a branch firewall with minimal downtime**: Cutover checklist.
+
 ## References
 **Fortinet**
 - [FortiCare and FortiGate Cloud login (activating FortiGate Cloud)](https://docs.fortinet.com/document/fortigate/7.6.7/administration-guide/424878)
